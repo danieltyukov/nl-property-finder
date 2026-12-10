@@ -11,11 +11,11 @@
   "dependencies": {
     "@nlpf/core": "*",
     "imapflow": "^2.12.2",
-    "nodemailer": "^10.6.2",
-    "mailparser": "^3.15.1"
+    "nodemailer": "^10.6.4",
+    "mailparser": "^3.15.2"
   },
   "devDependencies": {
     "@types/nodemailer": "^8.0.2",
-    "@types/mailparser": "^3.9.0"
+    "@types/mailparser": "^3.10.0"
   }
 }
