@@ -8,8 +8,8 @@
     "node": ">=22.12"
   },
   "devDependencies": {
-    "@playwright/test": "^1.65.2",
-    "@modelcontextprotocol/sdk": "^1.32.2"
+    "@playwright/test": "^1.66.1",
+    "@modelcontextprotocol/sdk": "^1.32.3"
   },
   "scripts": {
     "test": "playwright test"
